@@ -1,0 +1,6 @@
+A B 5.0 10.0 2.5 bus
+A C 8.0 5.0 5.0 metro
+B D 3.0 4.0 1.5 walk
+C D 2.0 3.0 2.0 metro
+D E 7.0 15.0 3.0 bus
+B E 10.0 12.0 4.0 bus
